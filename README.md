@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Rafael! 👋
 
-<!--
-**RafaelAlmeida02/RafaelAlmeida02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bem-vindo ao meu perfil GitHub 😄
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Ferramentas e Tecnologias
+- HTML
+- CSS
+- JavaScript *(em breve)*
+   
+## ⚡ Sobre mim
+- 😄 Tenho vontade de aprender todos os dias  
+- 📈 Estou no começo, mas já focado em crescer  
+- 🤝 Aceito dicas, sugestões e correções — sempre!
+- 🎯 Atualmente estudando desenvolvimento web
+- 🚀 Procurando evoluir meus projetos
