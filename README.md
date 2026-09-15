@@ -5,7 +5,7 @@ Bem-vindo ao meu perfil GitHub 😄
 ## Ferramentas e Tecnologias
 - HTML
 - CSS
-- JavaScript *(em breve)*
+- JavaScript 
    
 ## ⚡ Sobre mim
 - 😄 Tenho vontade de aprender todos os dias  
